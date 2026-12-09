@@ -13,10 +13,11 @@
 
 </div>
 
-## 👻 Pokédex entry
+## 🎓 M1 MIAGE, Université Toulouse Capitole
 
-Ectoplasme discret qui flotte entre web, automatisation et IA.
-Se nourrit d'ERP Odoo, de workflows n8n et de LLM locaux.
+Je suis en M1 MIAGE et je cherche une alternance pour la rentrée 2027. Je veux mettre en pratique ce que j'ai appris pendant mes années de Master MIAGE, et découvrir de nouvelles choses.
+
+Curieux et motivé, j'aimerais mettre mon énergie et mes compétences au service de projets, tout en continuant à apprendre.
 
 ## 🕹️ Quest log
 
