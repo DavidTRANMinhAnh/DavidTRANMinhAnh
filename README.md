@@ -49,6 +49,33 @@ Curieux et motivé, j'aimerais mettre mon énergie et mes compétences au servic
 
 **🗣️ Langues** : Français · English · Tiếng Việt
 
+<details>
+<summary>🇬🇧 English version</summary>
+
+## 🎓 M1 MIAGE, Université Toulouse Capitole
+
+I'm in the first year of the MIAGE Master's and looking for a work-study position (alternance) starting in September 2027. I want to put into practice what I've learned during my MIAGE Master's years, and discover new things.
+
+Curious and motivated, I'd like to put my energy and skills to work on projects while continuing to learn.
+
+## 🕹️ Quest log
+
+| Quest | Description | Stack | Status |
+|-------|-------------|-------|--------|
+| [pixel-fit](https://github.com/DavidTRANMinhAnh/pixel-fit) | Fitness tracking app | TypeScript | 🟢 In progress |
+| [DavidTRANMinhAnh.io](https://github.com/DavidTRANMinhAnh/DavidTRANMinhAnh.io) | Portfolio website | CSS | 🟢 Live |
+| ??? | Next project | ??? | ⏳ Loading... |
+
+## 🧰 Inventory
+
+**⚔️ Weapons (tech)**: Java, Spring Boot, Angular, TypeScript, C++, Oracle Database, REST API, Docker, Odoo, n8n, Ollama
+
+**🛡️ Skills**: Robotic process automation (RPA), information systems, V-model, teamwork, communication
+
+**🗣️ Languages**: French, English, Vietnamese
+
+</details>
+
 <div align="center">
 
 `PRESS START TO COLLABORATE` 👾
