@@ -13,6 +13,36 @@
 
 </div>
 
+<details>
+<summary>🇬🇧 English version</summary>
+
+## 🎓 M1 MIAGE, Université Toulouse Capitole
+
+I'm in the first year of the MIAGE Master's and looking for a work-study position (alternance) starting in September 2027. I want to put into practice what I've learned during my MIAGE Master's years, and discover new things.
+
+Curious and motivated, I'd like to put my energy and skills to work on projects while continuing to learn.
+
+## 🕹️ Quest log
+
+| Quest | Description | Stack | Status |
+|-------|-------------|-------|--------|
+| [pixel-fit](https://github.com/DavidTRANMinhAnh/pixel-fit) | Fitness tracking app | TypeScript | 🟢 In progress |
+| [DavidTRANMinhAnh.io](https://github.com/DavidTRANMinhAnh/DavidTRANMinhAnh.io) | Portfolio website | CSS | 🟢 Live |
+| [gestion-projet](https://github.com/DavidTRANMinhAnh/gestion-projet) | Project management web app: Gantt chart, timesheet, PDF and Excel export | JavaScript | 🟢 Done |
+| [uml-class-studio](https://github.com/DavidTRANMinhAnh/uml-class-studio) | Web editor for UML class diagrams | React, TypeScript | 🟢 Done |
+| [xournalpp-modernisation](https://github.com/DavidTRANMinhAnh/xournalpp-modernisation) | Patches for Xournal++: BPMN shapes, radial palette, handwriting | C++, Lua | 🟢 Done |
+| ??? | Next project | ??? | ⏳ Loading... |
+
+## 🧰 Inventory
+
+**⚔️ Weapons (tech)**: Java, Spring Boot, Angular, TypeScript, C++, Oracle Database, REST API, Docker, Odoo, n8n, Ollama
+
+**🛡️ Skills**: Robotic process automation (RPA), information systems, V-model, teamwork, communication
+
+**🗣️ Languages**: French, English, Vietnamese
+
+</details>
+
 ## 🎓 M1 MIAGE, Université Toulouse Capitole
 
 Je suis en M1 MIAGE et je cherche une alternance pour la rentrée 2027. Je veux mettre en pratique ce que j'ai appris pendant mes années de Master MIAGE, et découvrir de nouvelles choses.
@@ -25,6 +55,9 @@ Curieux et motivé, j'aimerais mettre mon énergie et mes compétences au servic
 |-------|-------------|-------|--------|
 | [pixel-fit](https://github.com/DavidTRANMinhAnh/pixel-fit) | Application de suivi sportif | TypeScript | 🟢 En cours |
 | [DavidTRANMinhAnh.io](https://github.com/DavidTRANMinhAnh/DavidTRANMinhAnh.io) | Site portfolio | CSS | 🟢 En ligne |
+| [gestion-projet](https://github.com/DavidTRANMinhAnh/gestion-projet) | Application web de gestion de projet : Gantt, feuille de temps, exports PDF et Excel | JavaScript | 🟢 Terminé |
+| [uml-class-studio](https://github.com/DavidTRANMinhAnh/uml-class-studio) | Éditeur web de diagrammes de classes UML | React, TypeScript | 🟢 Terminé |
+| [xournalpp-modernisation](https://github.com/DavidTRANMinhAnh/xournalpp-modernisation) | Patchs pour Xournal++ : formes BPMN, palette radiale, écriture manuscrite | C++, Lua | 🟢 Terminé |
 | ??? | Prochain projet | ??? | ⏳ Loading... |
 
 ## 🧰 Inventaire
@@ -48,33 +81,6 @@ Curieux et motivé, j'aimerais mettre mon énergie et mes compétences au servic
 `Automatisation des processus (RPA)` · `Système d'information` · `Cycle en V` · `Travail d'équipe` · `Communication`
 
 **🗣️ Langues** : Français · English · Tiếng Việt
-
-<details>
-<summary>🇬🇧 English version</summary>
-
-## 🎓 M1 MIAGE, Université Toulouse Capitole
-
-I'm in the first year of the MIAGE Master's and looking for a work-study position (alternance) starting in September 2027. I want to put into practice what I've learned during my MIAGE Master's years, and discover new things.
-
-Curious and motivated, I'd like to put my energy and skills to work on projects while continuing to learn.
-
-## 🕹️ Quest log
-
-| Quest | Description | Stack | Status |
-|-------|-------------|-------|--------|
-| [pixel-fit](https://github.com/DavidTRANMinhAnh/pixel-fit) | Fitness tracking app | TypeScript | 🟢 In progress |
-| [DavidTRANMinhAnh.io](https://github.com/DavidTRANMinhAnh/DavidTRANMinhAnh.io) | Portfolio website | CSS | 🟢 Live |
-| ??? | Next project | ??? | ⏳ Loading... |
-
-## 🧰 Inventory
-
-**⚔️ Weapons (tech)**: Java, Spring Boot, Angular, TypeScript, C++, Oracle Database, REST API, Docker, Odoo, n8n, Ollama
-
-**🛡️ Skills**: Robotic process automation (RPA), information systems, V-model, teamwork, communication
-
-**🗣️ Languages**: French, English, Vietnamese
-
-</details>
 
 <div align="center">
 
