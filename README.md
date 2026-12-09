@@ -1,6 +1,6 @@
 <div align="center">
 
-![Datpanda - Ghost type dev](banner.png)
+![Datpanda - Ghost type dev](banner-gengar.png)
 
 ```
 ╔══════════════════════════════════════╗
