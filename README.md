@@ -33,6 +33,17 @@ Curious and motivated, I'd like to put my energy and skills to work on projects 
 | [xournalpp-modernisation](https://github.com/DavidTRANMinhAnh/xournalpp-modernisation) | Patches for Xournal++: BPMN shapes, radial palette, handwriting | C++, Lua | 🟢 Done |
 | ??? | Next project | ??? | ⏳ Loading... |
 
+## 🎮 University projects (IUT de Blagnac)
+
+| Project | Context | What it is | Stack |
+|---------|---------|------------|-------|
+| [Bombardilo Crocodilo](https://github.com/DavidTRANMinhAnh/BombardiloCrocodilo) | Year 3, Jan 2026, pair project with Achraf Ameri | 3D arcade game inspired by Bomberman. My part: enemy AI, dynamic camera, loot system, level generation. | Godot |
+| Tower Defense | Year 3, Jan 2026, pair project with Achraf Ameri | New features for an existing tower defense game: a new tower, difficulty levels. Private repository. | Java |
+| Flop EDT | Year 3, Sep to Oct 2025 | Automatic timetable generator built from FlopEDT JSON exports, under no-overlap and availability constraints. Private repository. | Python |
+| Restaurant management | 2025 | App to manage dishes and menus (create, edit, delete) with a REST API. Private repository. | Angular |
+| [Candy Website](https://github.com/DavidTRANMinhAnh/sweetshops) | Year 2, SAÉ S3.01, 2024, group project | Online candy shop: cart, customer accounts, filtered selection, page security. | PHP, HTML, CSS |
+| Banking application | Year 1, group project | Banking management app with a database: accounts and employees. | JavaFX, SQL Server |
+
 ## 🧰 Inventory
 
 **⚔️ Weapons (tech)**: Java, Spring Boot, Angular, TypeScript, C++, Oracle Database, REST API, Docker, Odoo, n8n, Ollama
@@ -59,6 +70,17 @@ Curieux et motivé, j'aimerais mettre mon énergie et mes compétences au servic
 | [uml-class-studio](https://github.com/DavidTRANMinhAnh/uml-class-studio) | Éditeur web de diagrammes de classes UML | React, TypeScript | 🟢 Terminé |
 | [xournalpp-modernisation](https://github.com/DavidTRANMinhAnh/xournalpp-modernisation) | Patchs pour Xournal++ : formes BPMN, palette radiale, écriture manuscrite | C++, Lua | 🟢 Terminé |
 | ??? | Prochain projet | ??? | ⏳ Loading... |
+
+## 🎮 Projets universitaires (IUT de Blagnac)
+
+| Projet | Contexte | Ce que c'est | Stack |
+|--------|----------|--------------|-------|
+| [Bombardilo Crocodilo](https://github.com/DavidTRANMinhAnh/BombardiloCrocodilo) | BUT 3, jan. 2026, en binôme avec Achraf Ameri | Jeu d'arcade 3D inspiré de Bomberman. Ma part : IA des ennemis, caméra dynamique, système de loot, génération de niveau. | Godot |
+| Tower Defense | BUT 3, jan. 2026, en binôme avec Achraf Ameri | Ajout de fonctionnalités à un jeu de tower defense existant : nouvelle tour, niveaux de difficulté. Dépôt privé. | Java |
+| Flop EDT | BUT 3, sept. à oct. 2025 | Générateur automatique d'emploi du temps à partir des exports JSON de FlopEDT, sous contraintes de non-chevauchement et de disponibilités. Dépôt privé. | Python |
+| Gestion de restaurant | 2025 | Application de gestion de plats et de menus (création, modification, suppression) avec une API REST. Dépôt privé. | Angular |
+| [Candy Website](https://github.com/DavidTRANMinhAnh/sweetshops) | BUT 2, SAÉ S3.01, 2024, projet de groupe | Site de vente en ligne de bonbons : panier, comptes clients, sélection par filtres, sécurité des pages. | PHP, HTML, CSS |
+| Application bancaire | BUT 1, projet de groupe | Application de gestion bancaire avec base de données : comptes et employés. | JavaFX, SQL Server |
 
 ## 🧰 Inventaire
 
